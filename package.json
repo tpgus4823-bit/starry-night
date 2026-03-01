@@ -1,0 +1,21 @@
+{
+  "name": "costco-sale-scraper",
+  "version": "1.0.0",
+  "description": "코스트코 세일 블로그 스크래퍼 웹앱",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "puppeteer": "^24.37.5"
+  }
+}
